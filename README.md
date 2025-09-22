@@ -1,0 +1,1 @@
+# Two-Stage-Operational-Amplifier-Design-using-gm-ID-Methodology
